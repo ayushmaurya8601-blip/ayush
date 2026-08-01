@@ -1,0 +1,771 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    text-align: center;
+
+    overflow: hidden;
+
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* ऊपर वाले hearts */
+.hearts {
+    position: absolute;
+
+    top: 40px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    font-size: 35px;
+
+    white-space: nowrap;
+
+    animation: moveHearts 3s infinite alternate;
+}
+
+@keyframes moveHearts {
+    from {
+        transform: translateX(-50%) translateY(0);
+    }
+
+    to {
+        transform: translateX(-50%) translateY(20px);
+    }
+}
+
+/* Front page का card */
+.card {
+    width: 80%;
+    max-width: 550px;
+
+    padding: 50px 30px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.22);
+
+    border: 2px solid rgba(255, 255, 255, 0.7);
+
+    border-radius: 30px;
+
+    box-shadow: 0 10px 40px rgba(255, 255, 255, 0.25);
+
+    backdrop-filter: blur(10px);
+}
+
+/* Heading */
+h1 {
+    color: white;
+
+    font-size: 50px;
+
+    margin-bottom: 15px;
+
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Paragraph */
+p {
+    color: white;
+
+    font-size: 22px;
+
+    line-height: 1.5;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+
+    padding: 16px 35px;
+
+    font-size: 20px;
+
+    color: #d6336c;
+
+    background: white;
+
+    border: none;
+
+    border-radius: 40px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    transform: scale(1.1);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* दूसरे और तीसरे page के लिए */
+.second-page {
+    min-height: 100vh;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #F3E8FF,
+        #E9D5FF,
+        #DDD6FE
+    );
+}
+
+.second-page h1 {
+    color: #7c3a8e;
+}
+
+.second-page p {
+    color: #5b4164;
+
+    max-width: 600px;
+}
+body {
+    background: linear-gradient(
+        135deg,
+        #6A5ACD,
+        #A855F7,
+        #F472B6
+    );
+}
+
+/* Hey Beautiful वाला box */
+.card {
+    width: 80%;
+    max-width: 600px;
+
+    padding: 50px 40px;
+
+    background: rgba(255, 255, 255, 0.20);
+
+    border: 2px solid rgba(255, 255, 255, 0.65);
+
+    border-radius: 30px;
+
+    box-shadow: 0 15px 45px rgba(70, 20, 100, 0.35);
+
+    backdrop-filter: blur(12px);
+}
+
+/* Heading को अलग छोटा box देना हो तो */
+.card h1 {
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    background: rgba(255, 255, 255, 0.22);
+
+    border: 1px solid rgba(255, 255, 255, 0.6);
+
+    border-radius: 25px;
+
+    color: white;
+
+    margin-bottom: 20px;
+}
+/* Second aur third page ka main box */
+
+.second-page {
+    min-height: 90vh;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 50px 30px;
+
+    background: linear-gradient(
+        135deg,
+        #6A5ACD,
+        #A855F7,
+        #F472B6
+    );
+}
+
+/* Second aur third page ke andar glass box */
+
+.second-page::before {
+    content: "";
+
+    position: absolute;
+
+    width: 80%;
+    max-width: 650px;
+
+    height: 500px;
+
+    background: rgba(255, 255, 255, 0.20);
+
+    border: 2px solid rgba(255, 255, 255, 0.65);
+
+    border-radius: 35px;
+
+    box-shadow: 0 15px 45px rgba(70, 20, 100, 0.35);
+
+    backdrop-filter: blur(12px);
+
+    z-index: 0;
+}
+
+/* Text aur button ko box ke upar rakhega */
+
+.second-page h1,
+.second-page p,
+.second-page button {
+    position: relative;
+
+    z-index: 1;
+}
+
+/* Heading ka chhota box */
+
+.second-page h1 {
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    background: rgba(255, 255, 255, 0.22);
+
+    border: 1px solid rgba(255, 255, 255, 0.60);
+
+    border-radius: 25px;
+
+    color: white;
+
+    margin-bottom: 25px;
+}
+
+/* Message */
+
+.second-page p {
+    max-width: 550px;
+
+    color: white;
+
+    font-size: 22px;
+
+    margin: 10px 0;
+}
+.second-page h1 {
+    width: auto;
+
+    max-width: 90%;
+
+    padding: 12px 22px;
+
+    font-size: 38px;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+#photo-gallery {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(3, 150px);
+
+    gap: 15px;
+
+    justify-content: center;
+
+    margin-top: 25px;
+}
+
+
+.photo {
+
+    width: 150px;
+
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    border: 3px solid white;
+
+    opacity: 0;
+
+    transform:
+    scale(0.3)
+    rotate(-15deg);
+
+    transition: 0.8s;
+}
+
+
+#love-message {
+
+    margin-top: 25px;
+
+    font-size: 22px;
+
+    color: white;
+}
+.gift-page {
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+}
+
+
+.gift-box {
+    width: 80%;
+
+    max-width: 850px;
+
+    min-height: 450px;
+
+    padding: 50px 30px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    border: 2px solid white;
+
+    border-radius: 35px;
+
+    background: rgba(255, 255, 255, 0.18);
+
+    box-shadow:
+        0 10px 40px
+        rgba(255, 100, 180, 0.35);
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+.gift-box h1 {
+    font-size: 45px;
+
+    color: white;
+
+    margin-bottom: 25px;
+}
+
+
+.gift-box p {
+    font-size: 25px;
+
+    color: white;
+}
+.photo-grid {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(3, 1fr);
+
+    gap: 20px;
+
+    width: 100%;
+
+    margin-top: 30px;
+
+}
+
+
+.memory-photo {
+
+    width: 100%;
+
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    border: 2px solid white;
+
+    opacity: 0;
+
+    transform:
+    translateY(40px)
+    scale(0.8);
+
+    animation:
+    photoCome 0.8s
+    ease forwards;
+
+}
+
+
+.memory-photo:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.memory-photo:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.memory-photo:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.memory-photo:nth-child(4) {
+    animation-delay: 0.8s;
+}
+
+.memory-photo:nth-child(5) {
+    animation-delay: 1s;
+}
+
+.memory-photo:nth-child(6) {
+    animation-delay: 1.2s;
+}
+
+
+@keyframes photoCome {
+
+    to {
+
+        opacity: 1;
+
+        transform:
+        translateY(0)
+        scale(1);
+
+    }
+
+}
+.message-page {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-evenly;
+
+    padding: 40px;
+
+    box-sizing: border-box;
+}
+
+
+.left-images {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 35px;
+}
+
+
+.side-photo {
+
+    width: 240px;
+
+    height: 200px;
+
+    object-fit: cover;
+
+    border-radius: 25px;
+
+    border: 3px solid white;
+
+    box-shadow:
+    0 10px 30px
+    rgba(100, 50, 150, 0.4);
+
+    animation:
+    photoSlide 1s ease;
+}
+
+
+.top-photo {
+
+    transform:
+    rotate(-8deg);
+}
+
+
+.bottom-photo {
+
+    transform:
+    rotate(8deg);
+}
+
+
+.right-message {
+
+    width: 45%;
+
+    padding: 45px;
+
+    text-align: center;
+
+    color: white;
+
+    background:
+    rgba(255, 255, 255, 0.16);
+
+    border:
+    2px solid
+    rgba(255, 255, 255, 0.6);
+
+    border-radius: 35px;
+
+    transform:
+    rotate(4deg);
+
+    animation:
+    messageCome 1s ease;
+}
+
+
+.right-message h1 {
+
+    font-size: 25px;
+}
+
+
+.right-message p {
+
+    font-size: 15px;
+
+    line-height: 1.5;
+}
+
+
+@keyframes photoSlide {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+        translateX(- 75px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+
+@keyframes messageCome {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+        translateX(100px)
+        rotate(4deg);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+        translateX(0)
+        rotate(4deg);
+
+    }
+
+}
+.ending-page {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+}
+
+
+.ending-box {
+
+    width: 80%;
+
+    max-width: 700px;
+
+    padding: 60px 40px;
+
+    text-align: center;
+
+    color: white;
+
+    border:
+    2px solid
+    rgba(255, 255, 255, 0.7);
+
+    border-radius: 40px;
+
+    background:
+    rgba(255, 255, 255, 0.15);
+
+    box-shadow:
+    0 15px 50px
+    rgba(120, 60, 180, 0.4);
+
+    animation:
+    endingCome 1.2s ease;
+
+}
+
+
+.ending-box h1 {
+
+    font-size: 45px;
+
+}
+
+
+.heart {
+
+    font-size: 90px;
+
+    margin: 25px;
+
+    animation:
+    heartBeat 1s infinite;
+
+}
+
+
+.ending-box p {
+
+    font-size: 25px;
+
+    line-height: 1.6;
+
+}
+
+
+.ending-text {
+
+    font-size: 20px !important;
+
+}
+
+
+.ending-box h2 {
+
+    margin-top: 35px;
+
+    font-size: 30px;
+
+}
+
+
+@keyframes endingCome {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+        scale(0.6)
+        translateY(80px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+        scale(1)
+        translateY(0);
+
+    }
+
+}
+
+
+@keyframes heartBeat {
+
+    0% {
+
+        transform:
+        scale(1);
+
+    }
+
+    50% {
+
+        transform:
+        scale(1.25);
+
+    }
+
+    100% {
+
+        transform:
+        scale(1);
+
+    }
+
+}
